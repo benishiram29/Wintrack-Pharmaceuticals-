@@ -1,235 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wintrack-Pharma Contact</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Contact Us | Wintrack Pharmaceuticals</title>
+    <meta name="description" content="Contact Wintrack Pharmaceuticals in Gulshan-e-Iqbal, Karachi—interactive map, phone, email, and inquiry form.">
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <!-- Modern Fonts, Icons & Leaflet Map -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-<link rel="icon" href="logo.png" type="image/png">
+   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-     <script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const hamburgerBtn = document.querySelector('.hamburger');
 
-        navMenu.classList.toggle('open');
+    <div id="overlay"></div>
 
-        if (navMenu.classList.contains('open')) {
-            hamburgerBtn.style.display = 'none'; // Hide hamburger
-        } else {
-            hamburgerBtn.style.display = 'block'; // Show hamburger again
-        }
-    }
-</script>
-    <header>
-        <div class="headerMainDiv">
-            <div class="headerlogoWithText">
-                <img src="logo.png" alt="Wintrack Pharmaceutical Logo" class="logo">
-                <h1>Wintrack Pharmaceuticals</h1>
-            </div>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="Wintrack Pharmaceutical Logo">
+                <span>Wintrack Pharmaceuticals</span>
+            </a>
 
-            <!-- Hamburger Button -->
-            <button class="hamburger" onclick="toggleDrawer()">☰</button>
+            <button class="hamburger" id="openDrawerBtn" aria-label="Open menu">&#9776;</button>
 
-          
-         <!-- Updated Hamburger Menu HTML with Professional Touch -->
-<nav class="navbarLinks">
-    <ul id="navMenu">
-        <!-- Top Section: Logo + Close Button -->
-        <div style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;">
-            <img src="logo.png" alt="Logo" style="height: 40px;">
-            <button class="close-btn" onclick="toggleDrawer()">&times;</button>
-        </div>
+            <nav class="navbar-links" id="navMenu">
+                <div class="drawer-top mobile-only">
+                    <img src="logo.png" alt="Logo" style="height: 40px; background: #fff; padding: 4px 8px; border-radius: 8px;">
+                   
+                </div>
 
-        <!-- Navigation Links -->
-        <li><a href="index.html">Home</a></li>
-        <li><a href="aboutus.html">About Us</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="policies.html">Policies & Rules</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-<a id="contactreach" href="#reach" class="cta-btn">Reach Out To Us</a>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="policies.html">Policies &amp; Rules</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                    <li><a id="contactreach" href="#reach" class="cta-btn">Reach Out To Us</a></li>
+                </ul>
 
-      <!-- CTA Button -->
+                <div class="mobile-only mobile-contact">
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 6px;"><i class="fas fa-envelope"></i> <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a></p>
+                </div>
 
-<!-- Contact Info -->
-<div class="mobile-only mobile-contact">
-    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
-    <p><i class="fas fa-envelope"></i> <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a></p>
-</div>
-
-<!-- Social Icons -->
-<div class="mobile-only mobile-social">
-    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram">
-        <i class="fab fa-instagram"></i>
-    </a>
-    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-    </a>
-    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook">
-        <i class="fab fa-facebook-f"></i>
-    </a>
-</div>
-<div class="mobile-only mobile-contacts">
-    <img src="whitelogo.png" alt="Logo" style=" margin-left: 15px; height: 40px;"><p8>Create A Difference For Success!</p8>
-</div>
-    </ul>
-</nav>
-
-
+                <div class="mobile-only mobile-social">
+                    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </nav>
         </div>
     </header>
 
-<div id="overlay" onclick="toggleDrawer()"></div>
-<script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const overlay = document.getElementById('overlay');
-
-        navMenu.classList.toggle('open');
-        overlay.classList.toggle('active');
-
-        if (navMenu.classList.contains('open')) {
-            overlay.style.display = 'block'; // Show overlay
-        } else {
-            overlay.style.display = 'none'; // Hide overlay
-        }
-    }
-    </script>
-    
-
     <main>
-
-        <section id="contact">
-            <div class="container">
-                <br>
-                <h2><b>Contact Us</b></h2>
-                <div id="map"></div>
-                <br>
-                <h2>Wintrack Pharmaceuticals</h2>
-                <p id="special-paragraph"><b>Create a Difference for Success!</b></p><br><br>
-                <p><i class="fas fa-map-marker-alt"></i> Address: B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh</p>
-
-                <p><i class="fas fa-envelope"></i> Email: <a href="mailto:info@wintrackpharma.pk">info@wintrackpharma.com</a> |
-                    <a href="mailto:wintrackpharma@yahoo.com">wintrackpharma@yahoo.com</a>
+        <!-- Hero -->
+        <section class="page-hero">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                    
+                    <span>Contact Us</span>
+                </div>
+                <h1>Get in Touch with <span>Wintrack</span></h1>
+                <p>
+                    Create a Difference for Success! <br> Contact our Karachi head office for product details, supply inquiries, and customer assistance.
                 </p>
-                <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:02134814060">+92 213 481 4060</a></p>
             </div>
         </section>
 
+        <!-- Map, Info & Form -->
+        <section id="contact" class="pad">
+            <div class="container">
+                <span class="eyebrow">Head Office</span>
+                <h2 class="section-title">Wintrack Pharmaceuticals</h2>
+                <p class="tagline" id="special-paragraph">Create a Difference for Success!</p>
 
-<section class="contact-form-section" id="reach">
-    <div class="container">
-        <h3>Reach Out To Us!</h3>
-        <form action="https://formsubmit.co/wintrackpharmaceutical@gmail.com" method="POST">
-            <!-- Hidden field to prevent spam -->
-            <input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://benishiram29.github.io/Wintrack-Pharmaceuticals-/contact.html">
+                <div id="map"></div>
 
+                <div class="contact-layout">
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h3>Address</h3>
+                                <p>B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh</p>
+                            </div>
+                        </div>
 
-            <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" class="form-control" id="name" name="name" required placeholder="Enter your name">
-            </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h3>Phone</h3>
+                                <p><a href="tel:+922134814060">+92 213 481 4060</a></p>
+                            </div>
+                        </div>
 
-            <div class="form-group">
-                <label for="email">Your Email</label>
-                <input type="email" class="form-control" id="email" name="email" required placeholder="Enter your email">
-            </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h3>Email</h3>
+                                <p>
+                                    <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a><br>
+                                    <a href="mailto:wintrackpharma@gmail.com">wintrackpharma@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
 
-            <div class="form-group">
-                <label for="message">Your Message</label>
-                <textarea class="form-control" id="message" name="message" rows="4" required placeholder="Type your message..."></textarea>
-            </div>
+                    <div class="form-card" id="reach">
+                        <h3>Reach Out To Us!</h3>
+                        <p class="form-sub">Send us a message and our team will respond as soon as possible.</p>
 
-            <button type="submit" class="btn btn-primary">Send Message</button>
-        </form>
-    </div>
-</section>
+                        <form action="https://formsubmit.co/info@wintrack-pharmaceuticals.com" method="POST">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_next" value="https://www.wintrack-pharmaceuticals.com/contact.html">
 
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" class="form-control" id="name" name="name" required placeholder="Enter your name">
+                            </div>
 
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" class="form-control" id="email" name="email" required placeholder="Enter your email">
+                            </div>
 
-        <script>
-  var map = L.map('map').setView([24.9157, 67.0924], 16); // zoom 16 = street level
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="4" required placeholder="Type your message..."></textarea>
+                            </div>
 
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-  }).addTo(map);
-
-  // Optional: Add a marker at the address
-  L.marker([24.9271679,67.0937462]).addTo(map)
-    .bindPopup('B, 115, Block 3 Gulshan-e-Iqbal, Karachi')
-    .openPopup();
-</script>
-
-    </main>
-
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-left">
-                <p><i style="color: #d3d0d0;">Wintrack Pharmaceuticals</i><br><br> 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 has very highly professional team in all departments of the company.</p>
-            </div>
-            <div class="footer-center footer-info">
-                <p><i class="fas fa-map-marker-alt"></i> Address: B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh</p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:02134814060">+92 213 481 4060</a></p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-envelope"></i> Email:
-                    <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a> |
-                    <a href="mailto:wintrackpharma@yahoo.com">wintrackpharma@yahoo.com</a>
-                </p>
-                <hr class="footer-divider">
-            </div>
-
-            <div class="footer-section social-connect">
-                <p>Stay Connected with Us!</p>
-                <hr class="divider-line">
-                <div class="social-media-icons">
-                    <a href="https://www.instagram.com/wintrack.pharma_official?igsh=ZWcxamNwZmFndGg0" target="_blank" class="social-icon" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals/mycompany" target="_blank" class="social-icon" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" class="social-icon" aria-label="Facebook">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
+                            <button type="submit" class="btn-submit">
+                                Send Message <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
                 </div>
             </div>
+        </section>
+    </main>
 
-
-
-        </div>
-        <div class="footer-bottom">
-             <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
-            <img src="whitelogo.png" alt="Wintrack Pharmaceutical Logo" class="footer-logo">
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Wintrack Pharmaceuticals</h3>
+                    <p><strong>Wintrack Pharmaceuticals</strong> has a very highly professional team in all departments of the company.</p>
+                </div>
+                <div>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--green-bright); margin-right: 8px;"></i> B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Sindh</p>
+                    <p style="margin-top: 10px;"><i class="fas fa-phone-alt" style="color: var(--green-bright); margin-right: 8px;"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 10px;"><i class="fas fa-envelope" style="color: var(--green-bright); margin-right: 8px;"></i>
+                        <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a> |
+                        <a href="mailto:wintrackpharma@gmail.com">wintrackpharma@gmail.com</a>
+                    </p>
+                </div>
+                <div>
+                    <p style="font-weight: 600; color: var(--white);">Stay Connected with Us!</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
+                <img src="whitelogo.png" alt="Wintrack Logo" class="footer-logo-circle">
+            </div>
         </div>
     </footer>
-    <div class="bottom">
-        <!-- Footer content -->
-        <div class="bottom-arrow" onclick="scrollToTop()">
-            &#8593;
-            <!-- This is the up arrow symbol. You can use an icon or image if you prefer. -->
-        </div>
-    </div>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <button class="top-btn" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-    <script src="index.js"></script>
-
+    <script src="index.js" defer></script>
 </body>
-
 </html>

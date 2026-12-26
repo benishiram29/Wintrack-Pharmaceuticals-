@@ -1,285 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wintrack-Pharma Events</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Events | Wintrack Pharmaceuticals</title>
+    <meta name="description" content="Explore Wintrack Pharmaceuticals conferences, inauguration ceremony, sales conferences, and medical events.">
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <!-- Modern Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="icon" href="logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-     <script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const hamburgerBtn = document.querySelector('.hamburger');
 
-        navMenu.classList.toggle('open');
+    <div id="overlay"></div>
 
-        if (navMenu.classList.contains('open')) {
-            hamburgerBtn.style.display = 'none'; // Hide hamburger
-        } else {
-            hamburgerBtn.style.display = 'block'; // Show hamburger again
-        }
-    }
-</script>
-    <header>
-        <div class="headerMainDiv">
-            <div class="headerlogoWithText">
-                <img src="logo.png" alt="Wintrack Pharmaceutical Logo" class="logo">
-                <h1>Wintrack Pharmaceuticals</h1>
-            </div>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="Wintrack Pharmaceutical Logo">
+                <span>Wintrack Pharmaceuticals</span>
+            </a>
 
-         <!-- Hamburger Button -->
-            <button class="hamburger" onclick="toggleDrawer()">☰</button>
+            <button class="hamburger" id="openDrawerBtn" aria-label="Open menu">&#9776;</button>
 
-          
-         <!-- Updated Hamburger Menu HTML with Professional Touch -->
-<nav class="navbarLinks">
-    <ul id="navMenu">
-        <!-- Top Section: Logo + Close Button -->
-        <div style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;">
-            <img src="logo.png" alt="Logo" style="height: 40px;">
-            <button class="close-btn" onclick="toggleDrawer()">&times;</button>
-        </div>
+            <nav class="navbar-links" id="navMenu">
+                <div class="drawer-top mobile-only">
+                    <img src="logo.png" alt="Logo" style="height: 40px; background: #fff; padding: 4px 8px; border-radius: 8px;">
+                   
+                </div>
 
-        <!-- Navigation Links -->
-        <li><a href="index.html">Home</a></li>
-        <li><a href="aboutus.html">About Us</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="policies.html">Policies & Rules</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-<a href="contact.html#reach" class="cta-btn">Reach Out To Us</a>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="events.html" class="active">Events</a></li>
+                    <li><a href="policies.html">Policies &amp; Rules</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#reach" class="cta-btn">Reach Out To Us</a></li>
+                </ul>
 
+                <div class="mobile-only mobile-contact">
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 6px;"><i class="fas fa-envelope"></i> <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a></p>
+                </div>
 
-      <!-- CTA Button -->
-
-<!-- Contact Info -->
-<div class="mobile-only mobile-contact">
-    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
-    <p><i class="fas fa-envelope"></i> <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a></p>
-</div>
-
-<!-- Social Icons -->
-<div class="mobile-only mobile-social">
-    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram">
-        <i class="fab fa-instagram"></i>
-    </a>
-    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-    </a>
-    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook">
-        <i class="fab fa-facebook-f"></i>
-    </a>
-</div>
-<div class="mobile-only mobile-contacts">
-    <img src="whitelogo.png" alt="Logo" style=" margin-left: 15px; height: 40px;"><p8>Create A Difference For Success!</p8>
-</div>
-    </ul>
-</nav>
-
+                <div class="mobile-only mobile-social">
+                    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </nav>
         </div>
     </header>
-<div id="overlay" onclick="toggleDrawer()"></div>
-<script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const overlay = document.getElementById('overlay');
-
-        navMenu.classList.toggle('open');
-        overlay.classList.toggle('active');
-
-        if (navMenu.classList.contains('open')) {
-            overlay.style.display = 'block'; // Show overlay
-        } else {
-            overlay.style.display = 'none'; // Hide overlay
-        }
-    }
-    </script>
 
     <main>
-        <section id="events">
-            <div class="container">
-                <h2><b>Events</b></h2>
-                <p>Explore our memorable events and milestones that have shaped our journey. From Grand Inauguration to National & International Sales Conferences and Medical Conferences, each album captures the essence of our Dedication, Collaboration,
-                    and Success.</p>
-                <div class="albums">
-                    <div class="album" onclick="openAlbum('inauguration')">
-                        <img src="inauguration.jpg" alt="Inauguration Ceremony">
-                        <p1>Inauguration Ceremony</p1>
-                    </div>
-                    <div class="album" onclick="openAlbum('thailand')">
-                        <img src="thailand.JPG" alt="Thailand Conference">
-                        <p1>Thailand Annual Conference</p1>
-                    </div>
-                    <div class="album" onclick="openAlbum('malaysia')">
-                        <img src="malaysia.jpg" alt="Malaysia Conference">
-                        <p1>Malaysia Conference</p1>
-                    </div>
-                    <div class="album" onclick="openAlbum('asiapacific')">
-                        <img src="asiapacific.jpg" alt="Asia  Pacific Conference">
-                        <p1>Asia Pacific Conference</p1>
-                    </div>
-                    <div class="album" onclick="openAlbum('biennial')">
-                        <img src="biennial.jpg" alt="Biennial Intern Conference">
-                        <p1>Biennial Intern Conference</p1>
-                    </div>
+        <!-- Hero -->
+        <section class="page-hero">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                   
+                    <span>Events</span>
                 </div>
+                <h1>Milestones &amp; <span>Conferences</span></h1>
+                <p>
+                    Explore our memorable events and milestones that have shaped our journey—from Grand Inauguration
+                    to National &amp; International Sales Conferences and Medical Conferences.
+                </p>
             </div>
         </section>
 
-        <!-- Hidden album containers -->
-        <div id="inauguration" class="album-images">
-            <div class="image-gallery">
-                <h3><b>Inauguration Ceremony</b></h3><br>
-                <p>On June 15, 2019, Wintrack marked its first footprints in Karachi by opening its head office there. The day was also marked by the launch of Wintrack’s new product, "Welmide." The company's Chief Patron, Mr. Syed Qamaruddin, inaugurated
-                    the office as the Chief Guest.</p><br>
-                <img src="inauguration.jpg" alt="Image 1">
-                <img src="inauguration2.jpg" alt="Image 3">
-                <img src="inauguration4.jpg" alt="Image 5">
-                <img src="inauguration5.jpg" alt="Image 6">
-                <img src="inauguration6.jpg" alt="Image 7">
-            </div>
-        </div>
-
-        <div id="malaysia" class="album-images">
-            <div class="image-gallery">
-                <h3><b>Malaysia Conference</b></h3><br>
-                <p>The 4th Annual Sales Conference 2020 was held in Malaysia, where the company's sales strategies, achievements, and future goals were discussed with the team. Top performers were recognized with awards, and a celebratory event was organized
-                    to inspire and motivate the entire team.
-                </p><br>
-                <img src="malaysia.jpg" alt="Image 1">
-                <img src="malaysia1.jpg" alt="Image 2">
-                <img src="malaysia3.jpg" alt="Image 4">
-                <img src="malaysia4.jpg" alt="Image 5">
-                <img src="malaysia5.jpg" alt="Image 6">
-                <img src="malaysia6.jpg" alt="Image 7">
-                <img src="malaysia7.jpg" alt="Image 8">
-                <img src="malaysia8.jpg" alt="Image 9">
-                <img src="malaysia10.jpg" alt="Image 11">
-                <img src="malaysia11.jpg" alt="Image 12">
-                <img src="malaysia12.jpg" alt="Image 13">
-                <img src="malaysia13.jpg" alt="Image 14">
-                <img src="malaysia14.jpg" alt="Image 15">
-                <img src="malaysia16.jpg" alt="Image 17">
-                <img src="malaysia17.jpg" alt="Image 18">
-                <img src="malaysia18.jpg" alt="Image 19">
-                <img src="malaysia19.jpg" alt="Image 20">
-            </div>
-        </div>
-
-        <div id="thailand" class="album-images">
-            <div class="image-gallery">
-                <h3><b>Thailand Annual Conference</b></h3><br>
-                <p>The Annual Conference 2018 was held in Thailand, where the company's performance, targets, and growth were discussed with the team. Furthermore, awards were given to top performers, and a celebration was held to boost team morale.
-                </p><br>
-                <img src="thailand.JPG" alt="Image 1">
-                <img src="thailand1.jpg" alt="Image 2">
-                <img src="thailand3.jpg" alt="Image 4">
-                <img src="thailand4.jpg" alt="Image 5">
-                <img src="thailand5.jpg" alt="Image 6">
-                <img src="thailand7.jpg" alt="Image 8">
-                <img src="thailand8.jpg" alt="Image 9">
-                <img src="thailand9.jpg" alt="Image 10">
-                <img src="thailand10.jpg" alt="Image 11">
-                <img src="thailand11.jpg" alt="Image 12">
-                <img src="thailand12.jpg" alt="Image 13">
-                <img src="thailand14.jpg" alt="Image 15">
-            </div>
-        </div>
-
-        <div id="asiapacific" class="album-images">
-            <div class="image-gallery">
-                <h3><b>Asia Pacific Conference</b></h3><br>
-                <p>On March 22, the 17th Asia Pacific Conference, a prominent medical conference, was held in Karachi. The event provided a platform for discussing the latest advancements in the pharmaceutical sector and engaging with industry leaders, facilitated
-                    independently.
-                </p><br>
-                <img src="asiapacific.jpg" alt="Image 1">
-                <img src="asiapacific2.jpg" alt="Image 3">
-            </div>
-        </div>
-
-        <div id="biennial" class="album-images">
-            <div class="image-gallery">
-                <h3><b>Biennial Intern Peads Conference Karachi</b></h3><br>
-                <p>The 26th Biennial Intern Peads Conference was held in Karachi, focusing on the latest advancements and research in pediatric care. The conference brought together leading experts and practitioners to share insights, discuss emerging trends,
-                    and enhance collaborative efforts in the field of pediatric medicine.</p><br>
-                <img src="biennial.jpg" alt="Image 1">
-                <img src="biennial2.jpg" alt="Image 3">
-            </div>
-        </div>
-
-        <div id="lightbox" class="lightbox">
-            <span class="close" onclick="closeLightbox()">&times;</span>
-            <img class="lightbox-content" id="lightbox-img">
-            <a class="prev lightbox-nav" onclick="changeSlide(-1)">&#10094;</a>
-            <a class="next lightbox-nav" onclick="changeSlide(1)">&#10095;</a>
-        </div>
-
-
-    </main>
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-left">
-                <p><i style="color: #d3d0d0;">Wintrack Pharmaceuticals</i><br><br> 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 has very highly professional team in all departments of the company.</p>
-            </div>
-            <div class="footer-center footer-info">
-                <p><i class="fas fa-map-marker-alt"></i> Address: B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh</p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:02134814060">+92 213 481 4060</a></p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-envelope"></i> Email:
-                    <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a> |
-                    <a href="mailto:wintrackpharma@yahoo.com">wintrackpharma@yahoo.com</a>
+        <!-- Albums & Gallery -->
+        <section id="events" class="pad">
+            <div class="container">
+                <p class="section-lead">
+                    Select any album below to view its event summary and gallery. Click any photo to open full preview.
                 </p>
-                <hr class="footer-divider">
-            </div>
 
-            <div class="footer-section social-connect">
-                <p>Stay Connected with Us!</p>
-                <hr class="divider-line">
-                <div class="social-media-icons">
-                    <a href="https://www.instagram.com/wintrack.pharma_official?igsh=ZWcxamNwZmFndGg0" target="_blank" class="social-icon" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals/mycompany" target="_blank" class="social-icon" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" class="social-icon" aria-label="Facebook">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
+                <div class="albums-grid" id="albumsGrid">
+                    <div class="album-card" data-album="inauguration">
+                        <img src="inauguration.jpg" alt="Inauguration Ceremony">
+                        <div class="album-body">
+                            <strong>Inauguration Ceremony</strong>
+                            <span class="album-badge">5 Photos</span>
+                        </div>
+                    </div>
+                    <div class="album-card" data-album="thailand">
+                        <img src="thailand.JPG" alt="Thailand Annual Conference">
+                        <div class="album-body">
+                            <strong>Thailand Annual Conference</strong>
+                            <span class="album-badge">12 Photos</span>
+                        </div>
+                    </div>
+                    <div class="album-card" data-album="malaysia">
+                        <img src="malaysia.jpg" alt="Malaysia Conference">
+                        <div class="album-body">
+                            <strong>Malaysia Conference</strong>
+                            <span class="album-badge">17 Photos</span>
+                        </div>
+                    </div>
+                    <div class="album-card" data-album="asiapacific">
+                        <img src="asiapacific.jpg" alt="Asia Pacific Conference">
+                        <div class="album-body">
+                            <strong>Asia Pacific Conference</strong>
+                            <span class="album-badge">2 Photos</span>
+                        </div>
+                    </div>
+                    <div class="album-card" data-album="biennial">
+                        <img src="biennial.jpg" alt="International Peads Conference Karachi">
+                        <div class="album-body">
+                            <strong>International Peads Conference</strong>
+                            <span class="album-badge">2 Photos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Album Container --><div class="album-panel" id="albumPanel" hidden>
+    <div class="album-panel-head" style="display:flex; align-items:flex-start; justify-content:space-between; gap:16px; flex-wrap:nowrap; width:100%;">
+        <div style="flex:1 1 auto; min-width:0;">
+            <h2 id="albumTitle"></h2>
+            <p id="albumDesc"></p>
+        </div>
+        <button class="close-album-btn" id="closeAlbumBtn" type="button" style="flex:0 0 auto; white-space:nowrap;">Close Album &times;</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+</div>
+
+                <div class="events-note">
+                    Alongside these highlighted moments, Wintrack has successfully organized and actively participated
+                    in several other industry events, conferences, and initiatives, further strengthening its presence
+                    and commitment to growth and innovation.
                 </div>
             </div>
+        </section>
+    </main>
 
-
-
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-nav lightbox-prev" id="prevSlideBtn" aria-label="Previous photo">&#10094;</button>
+        <div class="lightbox-box">
+            <button class="lightbox-close" id="closeLightboxBtn" aria-label="Close preview">&times;</button>
+            <img id="lightboxImg" src="" alt="Event preview">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
         </div>
-        <div class="footer-bottom">
-             <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
-            <img src="whitelogo.png" alt="Wintrack Pharmaceutical Logo" class="footer-logo">
+        <button class="lightbox-nav lightbox-next" id="nextSlideBtn" aria-label="Next photo">&#10095;</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Wintrack Pharmaceuticals</h3>
+                    <p><strong>Wintrack Pharmaceuticals</strong> has a very highly professional team in all departments of the company.</p>
+                </div>
+                <div>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--green-bright); margin-right: 8px;"></i> B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Sindh</p>
+                    <p style="margin-top: 10px;"><i class="fas fa-phone-alt" style="color: var(--green-bright); margin-right: 8px;"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 10px;"><i class="fas fa-envelope" style="color: var(--green-bright); margin-right: 8px;"></i>
+                        <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a> |
+                        <a href="mailto:wintrackpharma@gmail.com">wintrackpharma@gmail.com</a>
+                    </p>
+                </div>
+                <div>
+                    <p style="font-weight: 600; color: var(--white);">Stay Connected with Us!</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
+                <img src="whitelogo.png" alt="Wintrack Logo" class="footer-logo-circle">
+            </div>
         </div>
     </footer>
-    <div class="bottom">
-        <!-- Footer content -->
-        <div class="bottom-arrow" onclick="scrollToTop()">
-            &#8593;
-            <!-- This is the up arrow symbol. You can use an icon or image if you prefer. -->
-        </div>
-    </div>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-    <script src="index.js"></script>
-
+    <button class="top-btn" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
+<script src="index.js" defer></script>
 </body>
-
 </html>

@@ -1,351 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wintrack Brands</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Products | Wintrack Pharmaceuticals</title>
+    <meta name="description" content="Explore Wintrack Pharmaceuticals brands and formulations—prescription therapies, quality-controlled medicines, and interactive product preview.">
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <!-- Modern Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-<link rel="icon" href="logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const hamburgerBtn = document.querySelector('.hamburger');
 
-        navMenu.classList.toggle('open');
+    <div id="overlay"></div>
 
-        if (navMenu.classList.contains('open')) {
-            hamburgerBtn.style.display = 'none'; // Hide hamburger
-        } else {
-            hamburgerBtn.style.display = 'block'; // Show hamburger again
-        }
-    }
-</script>
-    <header>
-        <div class="headerMainDiv">
-            <div class="headerlogoWithText">
-                <img src="logo.png" alt="Wintrack Pharmaceutical Logo" class="logo">
-                <h1>Wintrack Pharmaceuticals</h1>
-            </div>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="Wintrack Pharmaceutical Logo">
+                <span>Wintrack Pharmaceuticals</span>
+            </a>
 
-          <!-- Hamburger Button -->
-            <button class="hamburger" onclick="toggleDrawer()">☰</button>
+            <button class="hamburger" id="openDrawerBtn" aria-label="Open menu">&#9776;</button>
 
-          
-         <!-- Updated Hamburger Menu HTML with Professional Touch -->
-<nav class="navbarLinks">
-    <ul id="navMenu">
-        <!-- Top Section: Logo + Close Button -->
-        <div style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;">
-            <img src="logo.png" alt="Logo" style="height: 40px;">
-            <button class="close-btn" onclick="toggleDrawer()">&times;</button>
-        </div>
+            <nav class="navbar-links" id="navMenu">
+                <div class="drawer-top mobile-only">
+                    <img src="logo.png" alt="Logo" style="height: 40px; background: #fff; padding: 4px 8px; border-radius: 8px;">
+                   
+                </div>
 
-        <!-- Navigation Links -->
-        <li><a href="index.html">Home</a></li>
-        <li><a href="aboutus.html">About Us</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="policies.html">Policies & Rules</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-<a href="contact.html#reach" class="cta-btn">Reach Out To Us</a>
-      <!-- CTA Button -->
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="policies.html">Policies &amp; Rules</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#reach" class="cta-btn">Reach Out To Us</a></li>
+                </ul>
 
-<!-- Contact Info -->
-<div class="mobile-only mobile-contact">
-    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
-    <p><i class="fas fa-envelope"></i> <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a></p>
-</div>
+                <div class="mobile-only mobile-contact">
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 6px;"><i class="fas fa-envelope"></i> <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a></p>
+                </div>
 
-<!-- Social Icons -->
-<div class="mobile-only mobile-social">
-    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram">
-        <i class="fab fa-instagram"></i>
-    </a>
-    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-    </a>
-    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook">
-        <i class="fab fa-facebook-f"></i>
-    </a>
-</div>
-<div class="mobile-only mobile-contacts">
-    <img src="whitelogo.png" alt="Logo" style=" margin-left: 15px; height: 40px;"><p8>Create A Difference For Success!</p8>
-</div>
-    </ul>
-</nav>
-
+                <div class="mobile-only mobile-social">
+                    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </nav>
         </div>
     </header>
 
-<div id="overlay" onclick="toggleDrawer()"></div>
-<script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const overlay = document.getElementById('overlay');
-
-        navMenu.classList.toggle('open');
-        overlay.classList.toggle('active');
-
-        if (navMenu.classList.contains('open')) {
-            overlay.style.display = 'block'; // Show overlay
-        } else {
-            overlay.style.display = 'none'; // Hide overlay
-        }
-    }
-    </script>
     <main>
-
-        <section id="products">
-            <div class="container">
-                <br><br>
-                <h2><b>Wintrack Brands</b></h2>
-                <p>We provide a diverse range of pharmaceutical products designed to meet your health needs, including prescription medications, over-the-counter drugs, and specialized treatments.</p><br>
-                <div class="product-grid">
-                    <div class="product-item">
-                        <img src="1.jpg" alt="Product 1">
-                    </div>
-                    <div class="product-item">
-                        <img src="2.jpg" alt="Product 2">
-                    </div>
-
-                    <div class="product-item" style="display: none;">
-                        <img src="3.jpg" alt="Product 3">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="4.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="5.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="6.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="7.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="8.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="9.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="10.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="11.png" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="12.png" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="13.png" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="14.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="15.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="16.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="17.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="18.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="19.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="20.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="21.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="22.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="23.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="24.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="25.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="26.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="27.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="28.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="29.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="30.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="31.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="32.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="33.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="34.jpg" alt="Product 4">
-                    </div>
-                    <div class="product-item" style="display: none;">
-                        <img src="35.jpg" alt="Product 4">
-                    </div>
+        <!-- Hero -->
+        <section class="page-hero">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                   
+                    <span>Products</span>
                 </div>
-                <br><br>
-                <div class="button-container">
-                    <button id="viewMoreBtn">View More</button></div>
+                <h1>Wintrack <span>Brands</span></h1>
+                <p>
+                    We provide a diverse range of pharmaceutical products designed to meet your health needs,
+                    including prescription medications. Click any brand card to preview.
+                </p>
             </div>
         </section>
 
-        <script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const initiallyVisibleCount = 15; // Number of products to show initially
-        const incrementCount = 10; // Number of products to show/hide at a time
-        const hiddenItems = document.querySelectorAll('.product-item');
-        const viewMoreBtn = document.getElementById('viewMoreBtn');
-        const buttonContainer = document.querySelector('.button-container');
-        const viewLessBtn = document.createElement('button');
+        <!-- Product Catalog -->
+        <section id="products" class="pad">
+            <div class="container">
+                <div class="toolbar">
+                    <div class="filter-group" role="tablist" aria-label="Filter products">
+                        <button class="filter-btn active" data-filter="all">All Brands (33)</button>
+                        <button class="filter-btn" data-filter="featured">Featured</button>
+                        <button class="filter-btn" data-filter="catalog">Catalog</button>
+                    </div>
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="search" id="productSearch" placeholder="Search by brand or number..." aria-label="Search products">
+                    </div>
+                </div>
 
-        viewLessBtn.id = 'viewLessBtn';
-        viewLessBtn.textContent = 'View Less';
-        viewLessBtn.style.display = 'none'; // Initially hide the "View Less" button
-        buttonContainer.appendChild(viewLessBtn); // Add the "View Less" button
+                <div class="product-grid" id="productGrid">
+                    <div class="product-card" data-category="featured" data-name="Anan-D">
+                        <img src="anan-d.jpeg" alt="Anan-D">
+                        <div class="p-body"><strong>Anan-D</strong><span class="p-tag">Featured</span></div>
+                    </div>
+                    <div class="product-card" data-category="featured" data-name="Myslate">
+                        <img src="myslate.jpeg" alt="Myslate">
+                        <div class="p-body"><strong>Myslate</strong><span class="p-tag">Featured</span></div>
+                    </div>
 
-        // Initially show the first set of products
-        for (let i = 0; i < initiallyVisibleCount && i < hiddenItems.length; i++) {
-            hiddenItems[i].style.display = 'block';
-        }
+                    <div class="product-card" data-category="catalog" data-name="Product 1"><img src="1.jpg" alt="Product 1"><div class="p-body"><strong>Product 1</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 2"><img src="2.jpg" alt="Product 2"><div class="p-body"><strong>Product 2</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 3"><img src="3.jpg" alt="Product 3"><div class="p-body"><strong>Product 3</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 4"><img src="4.jpg" alt="Product 4"><div class="p-body"><strong>Product 4</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 5"><img src="5.jpg" alt="Product 5"><div class="p-body"><strong>Product 5</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 6"><img src="6.jpg" alt="Product 6"><div class="p-body"><strong>Product 6</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 7"><img src="7.jpg" alt="Product 7"><div class="p-body"><strong>Product 7</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 8"><img src="8.jpg" alt="Product 8"><div class="p-body"><strong>Product 8</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 9"><img src="9.jpg" alt="Product 9"><div class="p-body"><strong>Product 9</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 10"><img src="10.jpg" alt="Product 10"><div class="p-body"><strong>Product 10</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 11"><img src="11.png" alt="Product 11"><div class="p-body"><strong>Product 11</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 12"><img src="12.png" alt="Product 12"><div class="p-body"><strong>Product 12</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 13"><img src="13.png" alt="Product 13"><div class="p-body"><strong>Product 13</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 14"><img src="14.jpg" alt="Product 14"><div class="p-body"><strong>Product 14</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 15"><img src="15.jpg" alt="Product 15"><div class="p-body"><strong>Product 15</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 16"><img src="16.jpg" alt="Product 16"><div class="p-body"><strong>Product 16</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 17"><img src="17.jpg" alt="Product 17"><div class="p-body"><strong>Product 17</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 18"><img src="18.jpg" alt="Product 18"><div class="p-body"><strong>Product 18</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 19"><img src="19.jpg" alt="Product 19"><div class="p-body"><strong>Product 19</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 20"><img src="20.jpg" alt="Product 20"><div class="p-body"><strong>Product 20</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 21"><img src="21.jpg" alt="Product 21"><div class="p-body"><strong>Product 21</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 22"><img src="22.jpg" alt="Product 22"><div class="p-body"><strong>Product 22</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 23"><img src="23.jpg" alt="Product 23"><div class="p-body"><strong>Product 23</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 24"><img src="24.jpg" alt="Product 24"><div class="p-body"><strong>Product 24</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 25"><img src="25.jpg" alt="Product 25"><div class="p-body"><strong>Product 25</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 26"><img src="26.jpg" alt="Product 26"><div class="p-body"><strong>Product 26</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 27"><img src="27.jpg" alt="Product 27"><div class="p-body"><strong>Product 27</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 28"><img src="28.jpg" alt="Product 28"><div class="p-body"><strong>Product 28</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 30"><img src="30.jpg" alt="Product 30"><div class="p-body"><strong>Product 30</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 31"><img src="31.jpg" alt="Product 31"><div class="p-body"><strong>Product 31</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 33"><img src="33.jpg" alt="Product 33"><div class="p-body"><strong>Product 33</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 34"><img src="34.jpg" alt="Product 34"><div class="p-body"><strong>Product 34</strong><span class="p-tag">Wintrack</span></div></div>
+                    <div class="product-card" data-category="catalog" data-name="Product 35"><img src="35.jpg" alt="Product 35"><div class="p-body"><strong>Product 35</strong><span class="p-tag">Wintrack</span></div></div>
+                </div>
 
-        viewMoreBtn.addEventListener('click', function () {
-            const hiddenItems = document.querySelectorAll('.product-item[style="display: none;"]');
-            for (let i = 0; i < incrementCount && i < hiddenItems.length; i++) {
-                hiddenItems[i].style.display = 'block';
-            }
-
-            if (hiddenItems.length <= incrementCount) {
-                viewMoreBtn.style.display = 'none'; // Hide "View More" if all are visible
-            }
-
-            viewLessBtn.style.display = 'block'; // Show "View Less"
-        });
-
-        viewLessBtn.addEventListener('click', function () {
-            const allItems = document.querySelectorAll('.product-item');
-            let visibleCount = 0;
-
-            // Count visible items
-            allItems.forEach(item => {
-                if (item.style.display === 'block') visibleCount++;
-            });
-
-            // Hide items in reverse but don't hide first 15
-            let itemsToHide = Math.min(incrementCount, visibleCount - initiallyVisibleCount);
-            for (let i = allItems.length - 1; i >= 0 && itemsToHide > 0; i--) {
-                if (allItems[i].style.display === 'block' && i >= initiallyVisibleCount) {
-                    allItems[i].style.display = 'none';
-                    itemsToHide--;
-                }
-            }
-
-            // Hide "View Less" if only the initial are visible
-            const stillVisible = document.querySelectorAll('.product-item[style="display: block;"]').length;
-            if (stillVisible <= initiallyVisibleCount) {
-                viewLessBtn.style.display = 'none';
-            }
-
-            viewMoreBtn.style.display = 'block'; // Show "View More"
-        });
-    });
-</script>
-
-
-
-
-
+                <div class="empty-state" id="emptyState">No matching brands found.</div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-left">
-                <p><i style="color: #d3d0d0;">Wintrack Pharmaceuticals</i><br><br> 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 has very highly professional team in all departments of the company.</p>
-            </div>
-            <div class="footer-center footer-info">
-                <p><i class="fas fa-map-marker-alt"></i> Address: B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh</p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:02134814060">+92 213 481 4060</a></p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-envelope"></i> Email:
-                    <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a> |
-                    <a href="mailto:wintrackpharma@yahoo.com">wintrackpharma@yahoo.com</a>
-                </p>
-                <hr class="footer-divider">
-            </div>
-
-            <div class="footer-section social-connect">
-                <p>Stay Connected with Us!</p>
-                <hr class="divider-line">
-                <div class="social-media-icons">
-                    <a href="https://www.instagram.com/wintrack.pharma_official?igsh=ZWcxamNwZmFndGg0" target="_blank" class="social-icon" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals/mycompany" target="_blank" class="social-icon" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" class="social-icon" aria-label="Facebook">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
-                </div>
-            </div>
-
-
-
-        </div>
-        <div class="footer-bottom">
-              <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
-            <img src="whitelogo.png" alt="Wintrack Pharmaceutical Logo" class="footer-logo">
-        </div>
-    </footer>
-    <div class="bottom">
-        <!-- Footer content -->
-        <div class="bottom-arrow" onclick="scrollToTop()">
-            &#8593;
-            <!-- This is the up arrow symbol. You can use an icon or image if you prefer. -->
+    <!-- Product Image Popup Modal -->
+    <div id="productModal" class="img-modal" aria-hidden="true">
+        <div class="img-modal-box">
+            <button class="img-modal-close" id="closeProductModal" aria-label="Close popup">&times;</button>
+            <img id="modalProductImg" src="" alt="Product preview">
+            <div id="modalProductCaption" class="img-modal-caption"></div>
         </div>
     </div>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Wintrack Pharmaceuticals</h3>
+                    <p><strong>Wintrack Pharmaceuticals</strong> has a very highly professional team in all departments of the company.</p>
+                </div>
+                <div>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--green-bright); margin-right: 8px;"></i> B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Sindh</p>
+                    <p style="margin-top: 10px;"><i class="fas fa-phone-alt" style="color: var(--green-bright); margin-right: 8px;"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 10px;"><i class="fas fa-envelope" style="color: var(--green-bright); margin-right: 8px;"></i>
+                        <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a> |
+                        <a href="mailto:wintrackpharma@gmail.com">wintrackpharma@gmail.com</a>
+                    </p>
+                </div>
+                <div>
+                    <p style="font-weight: 600; color: var(--white);">Stay Connected with Us!</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
+                <img src="whitelogo.png" alt="Wintrack Logo" class="footer-logo-circle">
+            </div>
+        </div>
+    </footer>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+    <button class="top-btn" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
 
-    <script src="index.js"></script>
-
+    <script src="index.js" defer></script>
 </body>
-
 </html>

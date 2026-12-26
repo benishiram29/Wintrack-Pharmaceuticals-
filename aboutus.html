@@ -1,246 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wintrack-Pharma About Us</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>About Us | Wintrack Pharmaceuticals</title>
+    <meta name="description" content="Learn about Wintrack Pharmaceuticals—our leadership, history from Sukkur to Karachi, 80-member field force, vision, mission, and strengths.">
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <!-- Modern Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-<link rel="icon" href="logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const hamburgerBtn = document.querySelector('.hamburger');
 
-        navMenu.classList.toggle('open');
+    <div id="overlay"></div>
 
-        if (navMenu.classList.contains('open')) {
-            hamburgerBtn.style.display = 'none'; // Hide hamburger
-        } else {
-            hamburgerBtn.style.display = 'block'; // Show hamburger again
-        }
-    }
-</script>
-    <header>
-        <div class="headerMainDiv">
-            <div class="headerlogoWithText">
-                <img src="logo.png" alt="Wintrack Pharmaceutical Logo" class="logo">
-                <h1>Wintrack Pharmaceuticals</h1>
-            </div>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="Wintrack Pharmaceutical Logo">
+                <span>Wintrack Pharmaceuticals</span>
+            </a>
 
-            <!-- Hamburger Button -->
-            <button class="hamburger" onclick="toggleDrawer()">☰</button>
+            <button class="hamburger" id="openDrawerBtn" aria-label="Open menu">&#9776;</button>
 
-          
-         <!-- Updated Hamburger Menu HTML with Professional Touch -->
-<nav class="navbarLinks">
-    <ul id="navMenu">
-        <!-- Top Section: Logo + Close Button -->
-        <div style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;">
-            <img src="logo.png" alt="Logo" style="height: 40px;">
-            <button class="close-btn" onclick="toggleDrawer()">&times;</button>
-        </div>
+            <nav class="navbar-links" id="navMenu">
+                <div class="drawer-top mobile-only">
+                    <img src="logo.png" alt="Logo" style="height: 40px; background: #fff; padding: 4px 8px; border-radius: 8px;">
+                   
+                </div>
 
-        <!-- Navigation Links -->
-        <li><a href="index.html">Home</a></li>
-        <li><a href="aboutus.html">About Us</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="policies.html">Policies & Rules</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-<a href="contact.html#reach" class="cta-btn">Reach Out To Us</a>
-<script>
-  window.addEventListener('DOMContentLoaded', () => {
-    const hash = window.location.hash;
-    if (hash) {
-      const target = document.querySelector(hash);
-      if (target) {
-        target.scrollIntoView({
-          behavior: 'smooth'
-        });
-      }
-    }
-  });
-</script>
-      <!-- CTA Button -->
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html" class="active">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="policies.html">Policies &amp; Rules</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#reach" class="cta-btn">Reach Out To Us</a></li>
+                </ul>
 
-<!-- Contact Info -->
-<div class="mobile-only mobile-contact">
-    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
-    <p><i class="fas fa-envelope"></i> <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a></p>
-</div>
+                <div class="mobile-only mobile-contact">
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 6px;"><i class="fas fa-envelope"></i> <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a></p>
+                </div>
 
-<!-- Social Icons -->
-<div class="mobile-only mobile-social">
-    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram">
-        <i class="fab fa-instagram"></i>
-    </a>
-    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-    </a>
-    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook">
-        <i class="fab fa-facebook-f"></i>
-    </a>
-</div>
-<div class="mobile-only mobile-contacts">
-    <img src="whitelogo.png" alt="Logo" style=" margin-left: 15px; height: 40px;"><p8>Create A Difference For Success!</p8>
-</div>
-    </ul>
-</nav>
-
+                <div class="mobile-only mobile-social">
+                    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </nav>
         </div>
     </header>
 
-<div id="overlay" onclick="toggleDrawer()"></div>
-<script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const overlay = document.getElementById('overlay');
-
-        navMenu.classList.toggle('open');
-        overlay.classList.toggle('active');
-
-        if (navMenu.classList.contains('open')) {
-            overlay.style.display = 'block'; // Show overlay
-        } else {
-            overlay.style.display = 'none'; // Hide overlay
-        }
-    }
-    </script>
     <main>
-
-        <section id="about">
-            <div class="container">
-                <br><br><br>
-                <h2><b>About Us</b></h2>
-                <p>Welcome to 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬, a leading name in the pharmaceutical industry dedicated to enhancing health and improving lives. With a commitment to innovation, quality, and excellence, we strive to create
-                    a significant impact in the healthcare sector.</p>
-                <br><br>
-                <div class="team-member">
-                    <img src="chiefpatron.jpg" alt="Cheif Patron Photo">
-                    <h3>Syed Qamaruddin, <span style="font-size: 0.6em;">Chief Patron</span></h3>
-                    <p>As the Chief Patron, <b>Syed Qamaruddin</b> provides invaluable guidance and support, helping shape our strategic direction and uphold our commitment to excellence.</p>
-                </div><br>
-                <div class="team-member">
-                    <img src="ceo.jpg" alt="CEO Photo">
-                    <h3>Syed Moinuddin, <span style="font-size: 0.6em;">CEO</span></h3>
-                    <p>As the CEO, <b>Syed Moinuddin</b> brings over 25 years of experience in the pharmaceutical industry and leads our team with a vision for innovation and excellence.</p>
+        <!-- Hero -->
+        <section class="page-hero">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                  
+                    
+                    <span>About Us</span>
                 </div>
-
-                <br><br>
-                <h2><b>Company Profile</b></h2><br>
-                <h4>𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 has very highly professional team in all departments of the company.<br><br> 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 has grown from a small startup into a leading provider of innovative
-                    health solutions. Our journey began with a vision to revolutionize the pharmaceutical industry, and we have remained committed to that vision ever since.
-                </h4><br>
-                <div class="info-box">
-                    <div class="info-box-item left">
-                        <h3>𝐎𝐮𝐫 𝐕𝐢𝐬𝐢𝐨𝐧</h3>
-                    </div>
-                    <div class="info-box-item center">
-                        <h3>𝐎𝐮𝐫 𝐌𝐢𝐬𝐬𝐢𝐨𝐧</h3>
-                    </div>
-                    <div class="info-box-item right">
-                        <h3>𝐎𝐮𝐫 𝐕𝐚𝐥𝐮𝐞𝐬</h3>
-                    </div>
-                    <h5>To Be Open & 𝗛𝗼𝗻𝗲𝘀𝘁,<br> Whatever 𝗪𝗲 𝗗𝗼, We Do 𝗜𝘁 𝗥𝗶𝗴𝗵𝘁.</h5><br>
-                    <p2>We Aim to Conduct our Business based on the Highest Moral and Ethical standards, becoming a Prominent and Trusted leader in the Pharmaceutical Distribution Industry, and making a Significant contribution to society through the Effective
-                        Utilization of our Unique Strengths.
-                    </p2>
-                </div>
-        </section>
-
-
-        <section id="ideology">
-            <div class="container">
-                <h2>Company Profile</h2>
-                <p>At 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 , we regularly organize training programs to enhance the 
-                    professional capabilities of our team and ensure improved customer satisfaction and 
-                    regulatory compliance. Our team includes professionals with expertise in marketing 
-                    strategies and market research, enabling us to stay competitive and responsive to market 
-                    demands. We guarantee prompt product delivery through our efficient and reliable transport 
-                    network. 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 has consistenly expanded its footprint in the 
-                    pharmaceutical sector and remains committed to delivering products that exceed customer 
-                    expectations.
-            </div>
-        </section>
-
-        <section id="history">
-            <div class="container">
-                <h2>Our History</h2>
-                <p>The origin of 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 started from a pharmacy in Sukkur, which then turned into a distribution business and finally became a pharmaceutical company in Karachi in 2010. These milestones were not just due to luck but the result of hard
-                    work day and night with dedication. The aim was to <b>Create a Difference for Success!</b><br><br> Today, 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 stands as one of the leading pharma companies in Pakistan with more than <b>120 field
-                        force</b> members working across the country.</p>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-left">
-                <p><i style="color: #d3d0d0;">Wintrack Pharmaceuticals</i><br><br> 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 has very highly professional team in all departments of the company.</p>
-            </div>
-            <div class="footer-center footer-info">
-                <p><i class="fas fa-map-marker-alt"></i> Address: B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh</p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:02134814060">+92 213 481 4060</a></p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-envelope"></i> Email:
-                    <a href="mailto:info@wintrackpharma.com">info@wintrackpharma.com</a> |
-                    <a href="mailto:wintrackpharma@yahoo.com">wintrackpharma@yahoo.com</a>
+                <h1>Enhancing Health &amp; <span>Improving Lives</span></h1>
+                <p>
+                    Welcome to Wintrack Pharmaceuticals—a leading name in Pakistan's pharmaceutical industry,
+                    dedicated to innovation, quality, and excellence in healthcare.
                 </p>
-                <hr class="footer-divider">
             </div>
+        </section>
 
-            <div class="footer-section social-connect">
-                <p>Stay Connected with Us!</p>
-                <hr class="divider-line">
-                <div class="social-media-icons">
-                    <a href="https://www.instagram.com/wintrack.pharma_official?igsh=ZWcxamNwZmFndGg0" target="_blank" class="social-icon" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals/mycompany" target="_blank" class="social-icon" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" class="social-icon" aria-label="Facebook">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
+        <!-- Leadership -->
+        <section id="owners" class="pad">
+            <div class="container">
+                <span class="eyebrow">Leadership</span>
+                <h2 class="section-title">Our Leadership</h2>
+                <p class="section-lead">
+                    Guided by experienced leadership committed to ethical standards, scientific rigor, and long-term healthcare impact.
+                </p>
+                <div class="leadership-grid reveal">
+                    <div class="leader-card">
+                        <img src="chiefpatron.jpg" alt="Syed Qamaruddin, Chief Patron">
+                        <div>
+                            <span class="leader-role">Chief Patron</span>
+                            <h3>Syed Qamaruddin</h3>
+                            <p>Provides invaluable guidance and support, helping shape our strategic direction and uphold our commitment to excellence.</p>
+                        </div>
+                    </div>
+                    <div class="leader-card">
+                        <img src="ceo.jpg" alt="Syed Moinuddin, CEO">
+                        <div>
+                            <span class="leader-role">CEO</span>
+                            <h3>Syed Moinuddin</h3>
+                            <p>Brings over 25 years of experience in the pharmaceutical industry and leads our team with a vision for innovation and excellence.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
 
+        <!-- Company Profile -->
+        <section id="company-profile" class="pad alt-bg">
+            <div class="container reveal">
+                <div class="profile-box">
+                    <span class="eyebrow" style="color: var(--green-bright);">Who We Are</span>
+                    <h2>Company Profile</h2>
+                    <p>
+                        <strong>Wintrack Pharmaceuticals</strong> has a very highly professional team across all departments of the company.
+                    </p>
+                    <p>
+                        We have grown from a small startup into a leading provider of innovative health solutions. Our journey began with a vision to revolutionize the pharmaceutical industry, and we have remained committed to that vision ever since.
+                    </p>
+                </div>
+            </div>
+        </section>
 
+        <!-- Vision, Mission & Values -->
+        <section id="vision" class="pad">
+            <div class="container">
+                <span class="eyebrow">Foundation</span>
+                <h2 class="section-title">Our Vision, Mission &amp; Values</h2>
+                <div class="pillars-grid reveal">
+                    <div class="pillar-card">
+                        <div class="pillar-icon"><i class="fas fa-eye"></i></div>
+                        <h3>Our Vision</h3>
+                        <p>Set benchmarks in ethical pharmaceutical distribution and sustainable healthcare impact.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon"><i class="fas fa-bullseye"></i></div>
+                        <h3>Our Mission</h3>
+                        <p>Deliver reliable, accessible therapies that improve patient outcomes across Pakistan.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon"><i class="fas fa-heart-pulse"></i></div>
+                        <h3>Our Values</h3>
+                        <p>Integrity, transparency, scientific discipline, and accountability in every department.</p>
+                    </div>
+                </div>
 
-        </div>
-        <div class="footer-bottom">
-          <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
-            <img src="whitelogo.png" alt="Wintrack Pharmaceutical Logo" class="footer-logo">
-        </div>
-    </footer>
-    <div class="bottom">
-        <!-- Footer content -->
-        <div class="bottom-arrow" onclick="scrollToTop()">
-            &#8593;
-            <!-- This is the up arrow symbol. You can use an icon or image if you prefer. -->
+                <div class="statement-card reveal">
+                    <h3>To Be Open &amp; Honest, Whatever We Do, We Do It Right.</h3>
+                    <p>
+                        We aim to conduct our business with the highest moral and ethical standards, establishing ourselves as a trusted leader in the Pharmaceutical Distribution Industry, while making a meaningful contribution to society through the effective utilization of our unique strengths.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strengths -->
+       <section class="pad alt-bg">
+    <div class="container">
+        <div class="strengths-grid">
+            <div>
+                <span class="section-eyebrow">Capability</span>
+                <h2 class="section-title">Our Strengths</h2>
+                <p class="section-lead" style="margin-bottom: 0;">
+                    At <strong>Wintrack Pharmaceuticals</strong>, we regularly organize training programs
+                    to enhance the professional capabilities of our team and ensure improved customer
+                    satisfaction and regulatory compliance. Our team includes professionals with expertise
+                    in marketing strategies and market research, enabling us to stay competitive and
+                    responsive to market demands. We guarantee prompt product delivery through our efficient
+                    and reliable transport network. Wintrack has consistently expanded its footprint in the
+                    pharmaceutical sector and remains committed to delivering products that exceed customer
+                    expectations.
+                </p>
+            </div>
+
+            <div class="strengths-cards">
+                <div class="strength-mini-card">
+                    <div class="s-icon"><i class="fas fa-chalkboard-user"></i></div>
+                    <h3>Regular Training</h3>
+                    <p>Continuous team skill development &amp; compliance.</p>
+                </div>
+                <div class="strength-mini-card">
+                    <div class="s-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Market Research</h3>
+                    <p>Data-driven strategies responsive to demand.</p>
+                </div>
+                <div class="strength-mini-card">
+                    <div class="s-icon"><i class="fas fa-truck-fast"></i></div>
+                    <h3>Prompt Delivery</h3>
+                    <p>Efficient and reliable transport network.</p>
+                </div>
+                <div class="strength-mini-card">
+                    <div class="s-icon"><i class="fas fa-award"></i></div>
+                    <h3>Growing Footprint</h3>
+                    <p>Committed to exceeding customer expectations.</p>
+                </div>
+            </div>
         </div>
     </div>
+</section>
 
+       <!-- History -->
+<section id="history" class="pad">
+    <div class="container">
+        <div class="history-layout">
+            <div>
+                <span class="eyebrow">Journey</span>
+                <h2 class="section-title">Our History</h2>
+                <div class="history-card">
+                    <p>
+                        The origin of <strong>Wintrack</strong> started from a pharmacy in Sukkur, which then turned into a distribution business and finally became a pharmaceutical company in Karachi in <strong>2010</strong>. These milestones were not just due to luck but the result of hard work day and night with dedication. The aim was to <strong>Create a Difference for Success!</strong>
+                    </p>
+                    <p>
+                        Today, Wintrack stands as one of the leading pharmaceutical companies in Pakistan with a team of <strong>80 highly professional field force</strong> members delivering results beyond expectations and creating an impact equal to a much larger workforce across the country.
+                    </p>
+                </div>
+            </div>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+            <div class="milestone-cards">
+                <div class="milestone-mini-card">
+                    <div class="m-icon"><i class="fas fa-store"></i></div>
+                    <strong>Sukkur</strong>
+                    <span>Pharmacy Roots</span>
+                </div>
+                <div class="milestone-mini-card">
+                    <div class="m-icon"><i class="fas fa-building"></i></div>
+                    <strong>2010</strong>
+                    <span>Karachi Milestone</span>
+                </div>
+                <div class="milestone-mini-card">
+                    <div class="m-icon"><i class="fas fa-users"></i></div>
+                    <strong>80+</strong>
+                    <span>Field Force Team</span>
+                </div>
+                <div class="milestone-mini-card">
+                    <div class="m-icon"><i class="fas fa-briefcase-medical"></i></div>
+                    <strong>25+ Yrs</strong>
+                    <span>CEO Pharma Experience</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Wintrack Pharmaceuticals</h3>
+                    <p><strong>Wintrack Pharmaceuticals</strong> has a very highly professional team in all departments of the company.</p>
+                </div>
+                <div>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--green-bright); margin-right: 8px;"></i> B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Sindh</p>
+                    <p style="margin-top: 10px;"><i class="fas fa-phone-alt" style="color: var(--green-bright); margin-right: 8px;"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 10px;"><i class="fas fa-envelope" style="color: var(--green-bright); margin-right: 8px;"></i>
+                        <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a> |
+                        <a href="mailto:wintrackpharma@gmail.com">wintrackpharma@gmail.com</a>
+                    </p>
+                </div>
+                <div>
+                    <p style="font-weight: 600; color: var(--white);">Stay Connected with Us!</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
+                <img src="whitelogo.png" alt="Wintrack Logo" class="footer-logo-circle">
+            </div>
+        </div>
+    </footer>
 
+    <button class="top-btn" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
 
-    <script src="index.js"></script>
-
+    <script src="index.js" defer></script>
 </body>
-
 </html>
