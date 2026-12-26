@@ -169,16 +169,34 @@ if (contactReach) {
     }
 
     // 10. Leaflet Map (contact.html)
-    const mapEl = document.getElementById('map');
-    if (mapEl && typeof L !== 'undefined') {
-        const map = L.map('map').setView([24.9271679, 67.0937462], 16);
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        }).addTo(map);
-        L.marker([24.9271679, 67.0937462]).addTo(map)
-            .bindPopup('B, 115, Block 3 Gulshan-e-Iqbal, Karachi')
-            .openPopup();
-    }
+const mapEl = document.getElementById('map');
+
+if (mapEl && typeof L !== 'undefined') {
+    const map = L.map(mapEl, {
+        scrollWheelZoom: false
+    }).setView([24.9271679, 67.0937462], 16);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    L.marker([24.9271679, 67.0937462])
+        .addTo(map)
+        .bindPopup('B, 115, Block 3 Gulshan-e-Iqbal, Karachi')
+        .openPopup();
+
+    requestAnimationFrame(() => {
+        map.invalidateSize(true);
+
+        setTimeout(() => {
+            map.invalidateSize(true);
+        }, 500);
+    });
+
+    window.addEventListener('resize', () => {
+        map.invalidateSize(true);
+    });
+}
 
    // 11. Products Filter, Search & Modal / Lightbox Fallback (products.html + index.html)
     const productCards = Array.from(document.querySelectorAll('.product-card'));
