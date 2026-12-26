@@ -55,47 +55,96 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+
     // 4. Mobile Drawer
-const openDrawerBtn = document.getElementById('openDrawerBtn');
-const closeDrawerBtn = document.getElementById('closeDrawerBtn');
-const contactReach = document.getElementById('contactreach');
+    const openDrawerBtn = document.getElementById('openDrawerBtn');
+    const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+    const contactReach = document.getElementById('contactreach');
 
-const setDrawer = (open) => {
-    if (navMenu) navMenu.classList.toggle('open', open);
+    let savedScrollPosition = 0;
+    let drawerOpen = false;
 
-    if (overlay) {
-        overlay.classList.toggle('active', open);
-        overlay.style.display = '';
-    }
+    const setDrawer = (open) => {
+        if (!navMenu || drawerOpen === open) return;
 
-    body.classList.toggle('drawer-open', open);
+        if (open) {
+            savedScrollPosition = window.scrollY;
+            drawerOpen = true;
 
-    if (open && header) {
+            body.style.position = 'fixed';
+            body.style.top = `-${savedScrollPosition}px`;
+            body.style.left = '0';
+            body.style.right = '0';
+            body.style.width = '100%';
+
+            document.documentElement.style.overflow = 'hidden';
+
+        } else {
+            drawerOpen = false;
+
+            body.style.position = '';
+            body.style.top = '';
+            body.style.left = '';
+            body.style.right = '';
+            body.style.width = '';
+
+            document.documentElement.style.overflow = '';
+
+            requestAnimationFrame(() => {
+    window.scrollTo({
+        top: savedScrollPosition,
+        left: 0,
+        behavior: 'instant'
+    });
+});
+        }
+
+        navMenu.classList.toggle('open', open);
+
+        if (overlay) {
+            overlay.classList.toggle('active', open);
+            overlay.style.display = '';
+        }
+
+        body.classList.toggle('drawer-open', open);
+
+        if (header) {
+    header.classList.remove('header-hidden');
+
+    if (!open) {
         header.classList.remove('header-hidden');
     }
+}
+
+        if (openDrawerBtn) {
+            openDrawerBtn.setAttribute('aria-expanded', String(open));
+        }
+    };
 
     if (openDrawerBtn) {
-        openDrawerBtn.setAttribute('aria-expanded', String(open));
+        openDrawerBtn.addEventListener('click', () => {
+            setDrawer(!drawerOpen);
+        });
     }
-};
 
-if (openDrawerBtn) {
-    openDrawerBtn.addEventListener('click', () => {
-        setDrawer(!navMenu?.classList.contains('open'));
-    });
-}
+    if (closeDrawerBtn) {
+        closeDrawerBtn.addEventListener('click', () => {
+            setDrawer(false);
+        });
+    }
 
-if (closeDrawerBtn) {
-    closeDrawerBtn.addEventListener('click', () => setDrawer(false));
-}
+    if (overlay) {
+        overlay.addEventListener('click', () => {
+            setDrawer(false);
+        });
+    }
 
-if (overlay) {
-    overlay.addEventListener('click', () => setDrawer(false));
-}
+    if (contactReach) {
+        contactReach.addEventListener('click', () => {
+            setDrawer(false);
+        });
+    }
 
-if (contactReach) {
-    contactReach.addEventListener('click', () => setDrawer(false));
-}
 
     // 5. Same-Page Smooth Anchor Scroll + Cross-Page Hash Scroll
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
@@ -124,7 +173,7 @@ if (contactReach) {
         const currentY = window.scrollY;
         if (header) {
             header.classList.toggle('scrolled', currentY > 20);
-            const drawerOpen = navMenu && navMenu.classList.contains('open');
+            const drawerOpen = drawerOpen || (navMenu && navMenu.classList.contains('open'));
             const lightboxOpen = document.querySelector('.lightbox.open');
             const modalOpen = document.querySelector('.img-modal.open');
 

@@ -2077,3 +2077,88 @@ body.drawer-open {
 .contact-layout {
     padding-top: 30px !important;
 }
+
+/* FINAL MOBILE DRAWER POSITION FIX */
+
+@media (max-width: 960px) {
+
+    /* Keep header visible when drawer is open */
+    header:has(#navMenu.open) {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        transform: none !important;
+
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+
+        z-index: 1200 !important;
+    }
+
+    header.header-hidden:has(#navMenu.open) {
+        transform: none !important;
+    }
+
+    /* Keep drawer attached to the viewport */
+    #navMenu {
+        position: fixed !important;
+        top: 0 !important;
+        right: 0 !important;
+
+        width: min(340px, 88vw) !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+
+        z-index: 1201 !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+
+        transform: translateX(100%);
+        transition: transform 0.35s ease !important;
+    }
+
+    #navMenu.open {
+        right: 0 !important;
+        transform: translateX(0) !important;
+    }
+
+    #overlay {
+        z-index: 1199 !important;
+    }
+}
+
+/* Mobile drawer positioning and scroll lock */
+@media (max-width: 960px) {
+    #navMenu {
+        position: fixed !important;
+        top: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: min(340px, 88vw) !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+        z-index: 1201 !important;
+        transform: translateX(100%);
+        transition: transform 0.35s ease !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    #navMenu.open {
+        transform: translateX(0) !important;
+    }
+}
+
+/* Prevent body transforms from affecting fixed drawer */
+body,
+body.page-ready,
+body.page-leaving {
+    transform: none !important;
+}
+@media (max-width: 960px) {
+    header:has(#navMenu.open) {
+        transform: none !important;
+    }
+}
