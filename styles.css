@@ -1618,6 +1618,7 @@ footer a { color: var(--green-bright); text-decoration: none; }
         padding-left: 14px;
         padding-right: 14px;
     }
+    
 
     .brand span {
         font-size: 13px;
@@ -2160,5 +2161,132 @@ body.page-leaving {
 @media (max-width: 960px) {
     header:has(#navMenu.open) {
         transform: none !important;
+    }
+}
+
+/* EVENTS PAGE FIXES */
+
+/* Hero Heading */
+.page-hero h1 {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+/* Album Panel */
+.album-panel {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 40px auto 0;
+    padding: 32px;
+}
+
+/* Album Heading and Description */
+.album-panel-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    margin-bottom: 28px;
+    text-align: left;
+}
+
+.album-panel-info {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+.album-panel-info h2 {
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.album-panel-info p {
+    width: 100%;
+    max-width: none;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Gallery Layout */
+.gallery-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .page-hero h1 {
+        font-size: 2rem;
+        white-space: normal;
+    }
+
+    .album-panel {
+        padding: 20px;
+    }
+
+    .album-panel-head {
+        flex-direction: column;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .page-hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* GLOBAL TEXT JUSTIFICATION */
+
+
+li,
+.info-card,
+.pillar-card,
+.policy-card,
+.leader-card,
+
+.p-body,
+.history-card,
+.strength-mini-card,
+.milestone-mini-card {
+    text-align: justify;
+}
+.events-note {
+    text-align: justify;
+}
+.btn-glass {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+/* CHIEF PATRON & CEO IMAGES - MOBILE SIZE */
+
+@media (max-width: 600px) {
+    .leader-card img {
+        width: 120px !important;
+        height: 120px !important;
+        object-fit: cover;
+        border-radius: 16px;
+    }
+
+    .leader-card {
+        grid-template-columns: 120px 1fr !important;
+        gap: 16px !important;
+        align-items: center;
     }
 }
