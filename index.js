@@ -262,7 +262,10 @@ if (mapEl && typeof L !== 'undefined') {
         productCards.forEach((card) => {
             const cat = (card.dataset.category || 'all').toLowerCase();
             const name = (card.dataset.name || '').toLowerCase();
-            const matchCat = activeFilter === 'all' || cat === activeFilter;
+           const matchCat =
+    activeFilter === 'all' ||
+    cat === activeFilter ||
+    (activeFilter === 'catalog' && cat === 'featured');
             const matchQuery = !q || name.includes(q);
             const show = matchCat && matchQuery;
             card.style.display = show ? '' : 'none';
